@@ -2,9 +2,9 @@
 
 // 주연 인물 데이터 (A ~ ZG 매칭)
 const mainCharacters = [
-  { name: "현공대사", age: 78, gender: "남", position: "정도맹주 • 소림방장", faction: "소림사", group: "정파", martial: "백보신권 · 역근경", realm: "현경 완숙", look: "삭발, 자비로운 인상, 금안, 묵직한 체구", outfit: "황금색 가사", personality: "우직, 온후, 책임감 (1w9)", speech: "장중한 하오체", note: "정도맹의 수장이자 소림의 방장", img: "assets/A.png" },
+  { name: "현공대사", age: 78, gender: "남", position: "정도맹주 • 소림방장", faction: "소림사", group: "정파", martial: "백보신권 · 역근경", realm: "현경 극", look: "삭발, 자비로운 인상, 금안, 묵직한 체구", outfit: "황금색 가사", personality: "우직, 온후, 책임감 (1w9)", speech: "장중한 하오체", note: "정도맹의 수장이자 소림의 방장", img: "assets/A.png" },
   { name: "남궁설아", age: 24, gender: "여", position: "창공단주", faction: "남궁세가", group: "정파", martial: "창궁무애검법 · 제왕검형", realm: "화경 입문", look: "백장발, 청안, 절세냉미인, 거유", outfit: "청색 비단 무복", personality: "냉정, 무감정, 원칙주의 (1w2)", speech: "격식 존댓말", note: "후기지수 화경 고수", img: "assets/B.png" },
-  { name: "제갈혜", age: 22, gender: "여", position: "정도맹 총군사", faction: "제갈세가", group: "정파", martial: "기관진식 · 진법", realm: "마사 (방사)", look: "청순, 지혜로운 눈빛, 단아, 흑단발, 흑안", outfit: "백색 무복", personality: "신중, 지략적, 독점욕 (5w6)", speech: "나긋나긋한 존댓말", note: "정도맹 제일두뇌, 방술과 진법에 능통", img: "assets/C.png" },
+  { name: "제갈혜", age: 22, gender: "여", position: "정도맹 총군사", faction: "제갈세가", group: "정파", martial: "기관진식 · 진법", realm: "괴사 (방사)", look: "청순, 지혜로운 눈빛, 단아, 흑단발, 흑안", outfit: "백색 무복", personality: "신중, 지략적, 독점욕 (5w6)", speech: "나긋나긋한 존댓말", note: "정도맹 제일두뇌, 방술과 진법에 능통", img: "assets/C.png" },
   { name: "당소령", age: 20, gender: "여", position: "독암단주", faction: "사천당가", group: "정파", martial: "만독조법 · 만천화우", realm: "절정 완숙", look: "소악마상, 화려한 이목구비, 녹발 양갈래, 빈유", outfit: "검녹색 비단 무복", personality: "소악마, 도발적, 능글맞음 (8w7)", speech: "건방진 말투", note: "독과 암기의 천재, 의술에 능통", img: "assets/D.png" },
   { name: "팽아린", age: 23, gender: "여", position: "천호단주", faction: "하북팽가", group: "정파", martial: "혼원도법 · 오호단문도", realm: "초절정 입문", look: "호쾌한 인상, 장신, 갈발 포니테일, 폭유", outfit: "흑청색 무복", personality: "호쾌, 솔직, 대담 (8w9)", speech: "시원한 말투", note: "호쾌한 여장부", img: "assets/E.png" },
   { name: "모용혜", age: 21, gender: "여", position: "자전단주", faction: "모용세가", group: "정파", martial: "건곤파선검 · 두전성이", realm: "절정 입문", look: "고양이상, 자색 장발, 분홍안, 거유", outfit: "자색 화려한 무복", personality: "오만함, 지기 싫어함, 츤데레 (3w4)", speech: "도도한 말투", note: "모용세가 재건의 야망", img: "assets/F.png" },
