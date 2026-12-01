@@ -1,0 +1,158 @@
+/* 오프닝(먹 대결 → 제목 → 책장 넘김) 전용 스타일
+ * 오프닝이 끝나면 intro.js가 이 요소들을 자동으로 치웁니다.
+ */
+
+/* 오프닝이 재생되는 동안에는 스크롤 잠금 */
+body.locked {
+  overflow: hidden;
+  height: 100%;
+}
+
+/* ───────── 책(오프닝 표지) ───────── */
+#book {
+  position: fixed;
+  inset: 0;
+  z-index: 5000; /* 상단 메뉴(1000), 팝업(2000)보다 위 */
+  perspective: 2400px;
+  pointer-events: none;
+}
+
+#cover {
+  position: absolute;
+  inset: 0;
+  transform-origin: left center;
+  transform-style: preserve-3d;
+  pointer-events: auto;
+}
+
+#cover.flip {
+  pointer-events: none;
+  animation: flip 1.9s cubic-bezier(0.55, 0.05, 0.35, 1) forwards;
+}
+
+#book .face {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+#book .front { background: #d9c79e; }
+
+#book .back {
+  transform: rotateY(180deg);
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at center, rgba(255, 250, 235, 0.25), rgba(90, 60, 25, 0.35) 100%),
+    #cdb88c;
+}
+
+#stage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* 넘어가는 동안 종이 면에 드리우는 음영 */
+#book .front::after,
+#book .back::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0) 80%);
+}
+#cover.flip .front::after { animation: dimFront 1.9s linear forwards; }
+#cover.flip .back::after { animation: dimBack 1.9s linear forwards; }
+
+@keyframes flip {
+  from { transform: rotateY(0deg); }
+  to { transform: rotateY(-180deg); }
+}
+@keyframes dimFront {
+  0% { opacity: 0; }
+  50% { opacity: 0.7; }
+  100% { opacity: 0.7; }
+}
+@keyframes dimBack {
+  0% { opacity: 0.7; }
+  50% { opacity: 0.7; }
+  100% { opacity: 0; }
+}
+
+/* 아래 페이지(사이트)에 드리우는 그림자 */
+#shade {
+  position: fixed;
+  inset: 0;
+  z-index: 4000;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0) 70%);
+}
+body.opening #shade { animation: shade 1.9s ease-in-out forwards; }
+@keyframes shade {
+  0% { opacity: 0; }
+  35% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+/* ───────── 안내 문구와 [서책을 넘긴다.] 버튼 ───────── */
+#prompt {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 11%;
+  text-align: center;
+  font-family: 'Gungsuh', '궁서', 'Noto Serif KR', 'Batang', serif;
+  font-weight: 700;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 1s ease, transform 1s ease;
+  pointer-events: none;
+}
+#prompt.show {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+#prompt p {
+  margin: 0 0 18px;
+  font-size: clamp(21px, 2.8vw, 28px);
+  letter-spacing: 0.2em;
+  color: #130d09;
+}
+
+/* 먹 글씨처럼 조용한 글자 버튼 */
+#yes {
+  font-family: inherit;
+  font-size: clamp(23px, 3vw, 32px);
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: #130d09;
+  background: none;
+  border: none;
+  border-bottom: 1px solid rgba(19, 13, 9, 0.4);
+  padding: 6px 14px;
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+#yes:hover { border-bottom-color: rgba(19, 13, 9, 0.9); }
+
+#skip {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  z-index: 5;
+  background: none;
+  border: none;
+  font-family: 'Gungsuh', '궁서', 'Noto Serif KR', 'Batang', serif;
+  font-size: 19px;
+  font-weight: 700;
+  color: rgba(19, 13, 9, 0.75);
+  cursor: pointer;
+}
+#skip:hover { color: #130d09; }
