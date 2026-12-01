@@ -64,13 +64,13 @@ const ghostData = { name: "원혼 (冤魂)", category: "망령 • 사기 축적
 
 // 원혼 등급별 카드 데이터
 const ghostSubList = [
-  { name: "일혼", group: "원혼", category: "원혼 (冤魂)", desc: "사람에게 닭살, 가벼운 오한, 불쾌한 기척을 느끼게 함.", img: "ㄴㄱ" },
-  { name: "목혼", group: "원혼", category: "원혼 (冤魂)", desc: "몸살, 병적인 증상을 유발함.", img: "ㄴㄴ" },
-  { name: "화혼", group: "원혼", category: "원혼 (冤魂)", desc: "제령이 필요한 위험 존재. 살(殺)을 끼쳐 심하면 죽음에 이르게 함.", img: "ㄴㄷ" },
-  { name: "토혼", group: "원혼", category: "원혼 (冤魂)", desc: "수십 년 이상 존재. 사물에 영향, 환청, 정신 교란, 공간 오염 유발.", img: "ㄴㄹ" },
-  { name: "금혼", group: "원혼", category: "원혼 (冤魂)", desc: "100년 이상 존재. 일정 반경 지배, 강력한 환청·환각·정신 고통 부여.", img: "ㄴㅁ" },
-  { name: "수혼", group: "원혼", category: "원혼 (冤魂)", desc: "300년 이상 존재. 마수와 동급이며 영력이 실체화됨.", img: "ㄴㅂ" },
-  { name: "월혼", group: "원혼", category: "원혼 (冤魂)", desc: "500년 이상 존재. 원혼의 최고 등급이며 영수와 동급.", img: "ㄴㅅ" }
+  { name: "일혼", group: "원혼", category: "원혼 (冤魂)", desc: "사람에게 닭살, 가벼운 오한, 불쾌한 기척을 느끼게 함.", img: "assets/ㄴㄱ.png" },
+  { name: "목혼", group: "원혼", category: "원혼 (冤魂)", desc: "몸살, 병적인 증상을 유발함.", img: "assets/ㄴㄴ.png" },
+  { name: "화혼", group: "원혼", category: "원혼 (冤魂)", desc: "제령이 필요한 위험 존재. 살(殺)을 끼쳐 심하면 죽음에 이르게 함.", img: "assets/ㄴㄷ.png" },
+  { name: "토혼", group: "원혼", category: "원혼 (冤魂)", desc: "수십 년 이상 존재. 사물에 영향, 환청, 정신 교란, 공간 오염 유발.", img: "assets/ㄴㄹ.png" },
+  { name: "금혼", group: "원혼", category: "원혼 (冤魂)", desc: "100년 이상 존재. 일정 반경 지배, 강력한 환청·환각·정신 고통 부여.", img: "assets/ㄴㅁ.png" },
+  { name: "수혼", group: "원혼", category: "원혼 (冤魂)", desc: "300년 이상 존재. 마수와 동급이며 영력이 실체화됨.", img: "assets/ㄴㅂ.png" },
+  { name: "월혼", group: "원혼", category: "원혼 (冤魂)", desc: "500년 이상 존재. 원혼의 최고 등급이며 영수와 동급.", img: "assets/ㄴㅅ.png" }
 ];
 
 const monsterCardData = { name: "이매망량 (魑魅魍魎)", category: "괴물·요괴·이형의 존재 총칭", desc: "중원 및 새외에 존재하는 온갖 괴이와 영물들을 통칭합니다. 흉수부터 신수까지 다양한 등급과 위험도를 지닙니다.", img: "assets/ㄴ.png" };
