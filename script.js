@@ -81,29 +81,29 @@ const monsterSubList = [
   { name: "흑랑", group: "흉수", category: "흉수 (凶獸)", desc: "최하위 위험 개체. 칠흑 같은 털을 지닌 난폭한 늑대 무리.", img: "assets/ㄹ.png" },
   { name: "설표범", group: "흉수", category: "흉수 (凶獸)", desc: "최하위 위험 개체. 북해 설원 지역에 서식하는 은밀한 포식자.", img: "assets/ㅁ.png" },
   { name: "백악", group: "흉수", category: "흉수 (凶獸)", desc: "최하위 위험 개체. 온몸이 새하얗고 단단한 피부로 뒤덮힌 사냥꾼.", img: "assets/ㅎㅊ.png" },
-  { name: "봉희", group: "흉수", category: "흉수 (凶獸)", desc: "최하위 위험 개체. 논밭을 짓밟고 다니는 집채만 한 멧돼지.", img: "ㄱㄴ" },
-  { name: "구두사", group: "흉수", category: "흉수 (凶獸)", desc: "최하위 위험 개체. 아홉 개의 머리를 지닌 거대한 뱀.", img: "ㄱㄷ" },
+  { name: "봉희", group: "흉수", category: "흉수 (凶獸)", desc: "최하위 위험 개체. 논밭을 짓밟고 다니는 집채만 한 멧돼지.", img: "assets/ㄱㄴ.png" },
+  { name: "구두사", group: "흉수", category: "흉수 (凶獸)", desc: "최하위 위험 개체. 아홉 개의 머리를 지닌 거대한 뱀.", img: "assets/ㄱㄷ.png" },
 
   // 괴수 (怪獸)
   { name: "철갑지주", group: "괴수", category: "괴수 (怪獸)", desc: "일반적인 강한 괴물. 단단한 철갑 외殼을 지닌 거대 거미.", img: "assets/ㄷ.png" },
   { name: "괴조", group: "괴수", category: "괴수 (怪獸)", desc: "일반적인 강한 괴물. 하늘에서 날카로운 발톱으로 습격하는 거대 조류.", img: "assets/ㅅ.png" },
   { name: "루두안", group: "괴수", category: "괴수 (怪獸)", desc: "일반적인 강한 괴물. 사자의 몸에 코뿔소의 외뿔과 용의 비늘을 지닌 영물.", img: "assets/ㅎㅋ.png" },
   { name: "이무기", group: "괴수", category: "괴수 (怪獸)", desc: "일반적인 강한 괴물. 용이 되지 못하고 원한을 품은 거대 영물.", img: "assets/ㅍ.png" },
-  { name: "삼족오", group: "괴수", category: "괴수 (怪獸)", desc: "일반적인 강한 괴물. 세 개의 발을 가진 신성하고도 위험한 영조.", img: "assets/ㅈ.png" },
-  { name: "염화오공", group: "괴수", category: "괴수 (怪獸)", desc: "일반적인 강한 괴물. 온몸에 불꽃을 두른 거대한 지네.", img: "ㄱㄹ" },
+  { name: "삼족오", group: "괴수", category: "괴수 (怪獸)", desc: "일반적인 강한 괴물. 세 개의 발을 가진 신성하고도 위험한 영조. 사마영의 식신.", img: "assets/ㅈ.png" },
+  { name: "염화오공", group: "괴수", category: "괴수 (怪獸)", desc: "일반적인 강한 괴물. 온몸에 불꽃을 두른 거대한 지네.", img: "assets/ㄱㄹ.png" },
 
   // 요수 (妖獸)
-  { name: "해태", group: "요수", category: "요수 (妖獸)", desc: "상당한 지능과 힘을 가진 요괴급. 사마영의 식신.", img: "assets/ㅇ.png" },
+  { name: "해태", group: "요수", category: "요수 (妖獸)", desc: "상당한 지능과 힘을 가진 요괴급. 사자 형상의 영물로, 악한 것들을 처리한다.", img: "assets/ㅇ.png" },
   { name: "백택", group: "요수", category: "요수 (妖獸)", desc: "상당한 지능과 힘을 가진 요괴급. 천하의 길흉화복과 만물의 언어를 아는 지혜로운 영수.", img: "assets/ㅊ.png" },
   { name: "구미호", group: "요수", category: "요수 (妖獸)", desc: "상당한 지능과 힘을 가진 요괴급. 아홉 개의 꼬리를 지니고 사람을 홀리는 요물.", img: "assets/ㅋ.png" },
-  { name: "불가살이", group: "요수", category: "요수 (妖獸)", desc: "상당한 지능과 힘을 가진 요괴급. 쇠를 먹고 자라며 좀처럼 죽일 수 없는 요물. 샤르자의 식신.", img: "assets/ㅌ.png" },
-  { name: "아파오샤", group: "요수", category: "요수 (妖獸)", desc: "상당한 지능과 힘을 가진 요괴급. 검은 말의 형상으로 가뭄을 몰고 다니는 서역의 요마.", img: "ㄱㅁ" },
+  { name: "불가살이", group: "요수", category: "요수 (妖獸)", desc: "상당한 지능과 힘을 가진 요괴급. 쇠를 먹고 자라며 좀처럼 죽일 수 없는 요물.", img: "assets/ㅌ.png" },
+  { name: "아파오샤", group: "요수", category: "요수 (妖獸)", desc: "상당한 지능과 힘을 가진 요괴급. 검은 말의 형상으로 가뭄을 몰고 다니는 서역의 요마. 샤르자의 식신", img: "assets/ㄱㅁ.png" },
 
   // 마수 (魔獸)
   { name: "응룡", group: "마수", category: "마수 (魔獸)", desc: "최상위 괴이. 날개가 달린 강력한 용족 마수.", img: "assets/ㅎ.png" },
   { name: "기린", group: "마수", category: "마수 (魔獸)", desc: "최상위 괴이. 성인의 탄생에 나타난다는 전설 속의 영물.", img: "assets/ㅎㄱ.png" },
-  { name: "봉황", group: "마수", category: "마수 (魔獸)", desc: "최상위 괴이. 태평성대에 모습을 드러낸다는 오색 깃털의 영조.", img: "ㄱㅂ" },
-  { name: "영귀", group: "마수", category: "마수 (魔獸)", desc: "최상위 괴이. 천 년의 세월을 등에 지고 살아온 거대한 영물 거북.", img: "ㄱㅅ" },
+  { name: "봉황", group: "마수", category: "마수 (魔獸)", desc: "최상위 괴이. 태평성대에 모습을 드러낸다는 오색 깃털의 영조.", img: "assets/ㄱㅂ.png" },
+  { name: "영귀", group: "마수", category: "마수 (魔獸)", desc: "최상위 괴이. 천 년의 세월을 등에 지고 살아온 거대한 영물 거북.", img: "assets/ㄱㅅ.png" },
 
   // 영수 (靈獸)
   { name: "도올", group: "영수", category: "영수 (靈獸)", desc: "재앙급 존재. 난폭하고 물러섬이 없는 고대의 사흉.", img: "assets/ㅎㄴ.png" },
@@ -119,8 +119,8 @@ const monsterSubList = [
 
   // 패성왕 (覇聖王)
   { name: "무지기", group: "패성왕", category: "패성왕 (覇聖王)", desc: "신수 중 최강의 존재. 신들이 겨우 봉인한 물의 힘을 다루는 원숭이.", img: "assets/ㄱㅇ.png" },
-  { name: "황룡", group: "패성왕", category: "패성왕 (覇聖王)", desc: "신수 중 최강의 존재. 사방의 중심에 군림하는 황금빛 용.", img: "ㄱㅈ" },
-  { name: "아지다하카", group: "패성왕", category: "패성왕 (覇聖王)", desc: "신수 중 최강의 존재. 세 개의 머리를 지닌 서역의 사룡.", img: "ㄱㅊ" }
+  { name: "황룡", group: "패성왕", category: "패성왕 (覇聖王)", desc: "신수 중 최강의 존재. 사방의 중심에 군림하는 황금빛 용.", img: "assets/ㄱㅈ.png" },
+  { name: "아지다하카", group: "패성왕", category: "패성왕 (覇聖王)", desc: "신수 중 최강의 존재. 세 개의 머리를 지닌 서역의 사룡.", img: "assets/ㄱㅊ.png" }
 ];
 
 
