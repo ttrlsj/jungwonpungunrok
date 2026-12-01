@@ -62,6 +62,17 @@ const subCharacters = [
 // 인외 존재 데이터 (소문자 a ~ w 매칭)
 const ghostData = { name: "원혼 (冤魂)", category: "망령 • 사기 축적", desc: "한을 품고 현세에 남은 망령. 방사를 제외하고는 지각 불가능하며, 일혼부터 월혼까지의 등급을 거쳐 성장하고 인간의 육체를 강탈하거나 사기를 흡수합니다.", img: "assets/ㄱ.png" };
 
+// 원혼 등급별 카드 데이터
+const ghostSubList = [
+  { name: "일혼", group: "원혼", category: "원혼 (冤魂)", desc: "사람에게 닭살, 가벼운 오한, 불쾌한 기척을 느끼게 함.", img: "ㄴㄱ" },
+  { name: "목혼", group: "원혼", category: "원혼 (冤魂)", desc: "몸살, 병적인 증상을 유발함.", img: "ㄴㄴ" },
+  { name: "화혼", group: "원혼", category: "원혼 (冤魂)", desc: "제령이 필요한 위험 존재. 살(殺)을 끼쳐 심하면 죽음에 이르게 함.", img: "ㄴㄷ" },
+  { name: "토혼", group: "원혼", category: "원혼 (冤魂)", desc: "수십 년 이상 존재. 사물에 영향, 환청, 정신 교란, 공간 오염 유발.", img: "ㄴㄹ" },
+  { name: "금혼", group: "원혼", category: "원혼 (冤魂)", desc: "100년 이상 존재. 일정 반경 지배, 강력한 환청·환각·정신 고통 부여.", img: "ㄴㅁ" },
+  { name: "수혼", group: "원혼", category: "원혼 (冤魂)", desc: "300년 이상 존재. 마수와 동급이며 영력이 실체화됨.", img: "ㄴㅂ" },
+  { name: "월혼", group: "원혼", category: "원혼 (冤魂)", desc: "500년 이상 존재. 원혼의 최고 등급이며 영수와 동급.", img: "ㄴㅅ" }
+];
+
 const monsterCardData = { name: "이매망량 (魑魅魍魎)", category: "괴물·요괴·이형의 존재 총칭", desc: "중원 및 새외에 존재하는 온갖 괴이와 영물들을 통칭합니다. 흉수부터 신수까지 다양한 등급과 위험도를 지닙니다.", img: "assets/ㄴ.png" };
 
 const monsterSubList = [
@@ -119,6 +130,7 @@ window.addEventListener('DOMContentLoaded', () => {
   renderMainCharacters('all');
   renderSubCharacters();
   renderGhostCard();
+  renderGhostSubList();
   renderMonsterCard();
   renderMonsterSubList('all');
   setupFilters();
@@ -203,6 +215,28 @@ function renderGhostCard() {
   `;
   card.addEventListener('click', () => openModalDetail(ghostData.name, ghostData.category, `<div class="modal-detail-row" style="line-height:1.6;">${ghostData.desc}</div>`, ghostData.img));
   container.appendChild(card);
+}
+
+function renderGhostSubList() {
+  const grid = document.getElementById('ghost-sub-grid');
+  grid.innerHTML = '';
+
+  ghostSubList.forEach(g => {
+    const card = document.createElement('div');
+    card.className = 'char-card';
+    const imgStyle = g.img ? `background-image: url('${g.img}');` : '';
+    const placeholderText = g.img ? '' : '[ 원혼 이미지 공간 ]';
+
+    card.innerHTML = `
+      <div class="card-img-placeholder" style="${imgStyle}">${placeholderText}</div>
+      <div class="card-info">
+        <div class="card-name">${g.name}</div>
+        <div class="card-tag">${g.category}</div>
+      </div>
+    `;
+    card.addEventListener('click', () => openModalDetail(g.name, g.category, `<div class="modal-detail-row" style="line-height:1.6;">${g.desc}</div>`, g.img));
+    grid.appendChild(card);
+  });
 }
 
 function renderMonsterCard() {
